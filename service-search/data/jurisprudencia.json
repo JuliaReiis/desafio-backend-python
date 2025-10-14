@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "tribunal": "TRT 15ª Região",
+    "classe": "Recurso Ordinário",
+    "assunto": "Contrato de trabalho - responsabilidade subsidiária",
+    "ementa": "RESPONSABILIDADE SUBSIDIÁRIA. CONTRATO DE PRESTAÇÃO DE SERVIÇOS. A empresa tomadora responde subsidiariamente pelas obrigações trabalhistas não adimplidas pela prestadora.",
+    "relator": "João da Silva",
+    "data_julgamento": "2022-03-10"
+  },
+  {
+    "id": 2,
+    "tribunal": "TJSP",
+    "classe": "Apelação Cível",
+    "assunto": "Danos morais - acidente de trânsito",
+    "ementa": "ACIDENTE DE TRÂNSITO. DANO MORAL E MATERIAL. RESPONSABILIDADE CIVIL CONFIGURADA. Fixação de indenização proporcional ao prejuízo.",
+    "relator": "Maria Oliveira",
+    "data_julgamento": "2023-01-25"
+  },
+  {
+    "id": 3,
+    "tribunal": "TRF 3ª Região",
+    "classe": "Mandado de Segurança",
+    "assunto": "Tributário - compensação de créditos",
+    "ementa": "TRIBUTÁRIO. COMPENSAÇÃO DE CRÉDITOS. POSSIBILIDADE RECONHECIDA. SEGURANÇA CONCEDIDA.",
+    "relator": "Carlos Pereira",
+    "data_julgamento": "2021-08-12"
+  },
+  {
+    "id": 4,
+    "tribunal": "TST",
+    "classe": "Recurso de Revista",
+    "assunto": "Justa causa - abandono de emprego",
+    "ementa": "JUSTA CAUSA. ABANDONO DE EMPREGO. NÃO CONFIGURAÇÃO. AUSÊNCIA DE PROVAS DE INTENÇÃO DE ABANDONO.",
+    "relator": "Fernanda Costa",
+    "data_julgamento": "2022-09-05"
+  },
+  {
+    "id": 5,
+    "tribunal": "TJMG",
+    "classe": "Agravo de Instrumento",
+    "assunto": "Execução fiscal - prescrição intercorrente",
+    "ementa": "EXECUÇÃO FISCAL. PRESCRIÇÃO INTERCORRENTE RECONHECIDA. EXTINÇÃO DO PROCESSO.",
+    "relator": "Ricardo Almeida",
+    "data_julgamento": "2020-11-19"
+  },
+  {
+    "id": 6,
+    "tribunal": "TJRS",
+    "classe": "Apelação Cível",
+    "assunto": "Responsabilidade civil - erro médico",
+    "ementa": "ERRO MÉDICO. RESPONSABILIDADE CIVIL. AUSÊNCIA DE NEGLIGÊNCIA. IMPROCEDÊNCIA MANTIDA.",
+    "relator": "Patrícia Nogueira",
+    "data_julgamento": "2021-06-15"
+  },
+  {
+    "id": 7,
+    "tribunal": "TRT 2ª Região",
+    "classe": "Recurso Ordinário",
+    "assunto": "Horas extras - jornada de trabalho",
+    "ementa": "HORAS EXTRAS. JORNADA DE TRABALHO NÃO COMPROVADA. ÔNUS DA PROVA DO EMPREGADO. RECURSO IMPROVIDO.",
+    "relator": "Luiz Henrique Ramos",
+    "data_julgamento": "2023-04-10"
+  },
+  {
+    "id": 8,
+    "tribunal": "TJDFT",
+    "classe": "Apelação Cível",
+    "assunto": "Direito do consumidor - cobrança indevida",
+    "ementa": "CONSUMIDOR. COBRANÇA INDEVIDA. DANO MORAL PRESUMIDO. INDENIZAÇÃO MANTIDA.",
+    "relator": "Beatriz Fernandes",
+    "data_julgamento": "2022-02-18"
+  },
+  {
+    "id": 9,
+    "tribunal": "TRF 1ª Região",
+    "classe": "Apelação em Mandado de Segurança",
+    "assunto": "Servidor público - adicional de periculosidade",
+    "ementa": "SERVIDOR PÚBLICO. ADICIONAL DE PERICULOSIDADE. DIREITO RECONHECIDO. SENTENÇA MANTIDA.",
+    "relator": "Eduardo Rocha",
+    "data_julgamento": "2021-10-07"
+  },
+  {
+    "id": 10,
+    "tribunal": "TST",
+    "classe": "Recurso de Revista",
+    "assunto": "Assédio moral - indenização",
+    "ementa": "ASSÉDIO MORAL. INDENIZAÇÃO POR DANO MORAL. CONFIGURAÇÃO. VALOR MANTIDO POR RAZOABILIDADE.",
+    "relator": "Cláudia Lima",
+    "data_julgamento": "2023-03-12"
+  },
+  {
+    "id": 11,
+    "tribunal": "TJSP",
+    "classe": "Apelação Cível",
+    "assunto": "Locação - despejo por falta de pagamento",
+    "ementa": "LOCAÇÃO. DESPEJO POR FALTA DE PAGAMENTO. PROCEDÊNCIA DO PEDIDO. RECURSO IMPROVIDO.",
+    "relator": "Marcelo Tavares",
+    "data_julgamento": "2022-05-09"
+  },
+  {
+    "id": 12,
+    "tribunal": "TJBA",
+    "classe": "Apelação Criminal",
+    "assunto": "Crimes contra o patrimônio - furto simples",
+    "ementa": "FURTO SIMPLES. MATERIALIDADE E AUTORIA COMPROVADAS. REDUÇÃO DA PENA BASE. PARCIAL PROVIMENTO.",
+    "relator": "Andréa Martins",
+    "data_julgamento": "2020-12-22"
+  },
+  {
+    "id": 13,
+    "tribunal": "TJPE",
+    "classe": "Apelação Cível",
+    "assunto": "Plano de saúde - negativa de cobertura",
+    "ementa": "PLANO DE SAÚDE. NEGATIVA INDEVIDA DE COBERTURA. DANO MORAL CONFIGURADO. INDENIZAÇÃO DEVIDA.",
+    "relator": "Roberto Farias",
+    "data_julgamento": "2023-08-02"
+  },
+  {
+    "id": 14,
+    "tribunal": "TJSC",
+    "classe": "Apelação Cível",
+    "assunto": "Responsabilidade civil - vício em produto",
+    "ementa": "RESPONSABILIDADE CIVIL. VÍCIO EM PRODUTO. RESTITUIÇÃO DO VALOR PAGO. SENTENÇA MANTIDA.",
+    "relator": "Juliana Prado",
+    "data_julgamento": "2021-09-27"
+  },
+  {
+    "id": 15,
+    "tribunal": "TRF 4ª Região",
+    "classe": "Mandado de Segurança",
+    "assunto": "Licitação pública - habilitação técnica",
+    "ementa": "LICITAÇÃO PÚBLICA. HABILITAÇÃO TÉCNICA. AUSÊNCIA DE REQUISITOS. ATO ADMINISTRATIVO LEGÍTIMO.",
+    "relator": "Rafael Cunha",
+    "data_julgamento": "2022-11-14"
+  }
+]

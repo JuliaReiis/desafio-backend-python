@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: auth-postgres
+    environment:
+      POSTGRES_USER: auth_user
+      POSTGRES_PASSWORD: auth_password
+      POSTGRES_DB: auth_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - backend-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U auth_user -d auth_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  service-auth:
+    build: ./service-auth
+    container_name: service-auth
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://auth_user:auth_password@postgres:5432/auth_db
+      JWT_SECRET_KEY: super-secret-jwt-key-change-in-production-min-32-characters
+      JWT_ALGORITHM: HS256
+      ACCESS_TOKEN_EXPIRE_MINUTES: 30
+      API_V1_PREFIX: /api/v1
+      PROJECT_NAME: Auth Service
+      DEBUG: "False"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - backend-network
+    restart: unless-stopped
+
+  service-search:
+    build: ./service-search
+    container_name: service-search
+    ports:
+      - "8001:8001"
+    environment:
+      JWT_SECRET_KEY: super-secret-jwt-key-change-in-production-min-32-characters
+      JWT_ALGORITHM: HS256
+      API_V1_PREFIX: /api/v1
+      PROJECT_NAME: Search Service
+      DEBUG: "False"
+      DATASET_PATH: data/jurisprudencia.json
+    volumes:
+      - ./service-search/data:/app/data
+    networks:
+      - backend-network
+    restart: unless-stopped
+
+networks:
+  backend-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+
